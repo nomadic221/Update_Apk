@@ -2,8 +2,59 @@
   "status": true,
   "new_version": "9.0.05.0831.03",
   "dialog_data": {
-    "title": "",
+    "title": "Default",
     "download_link": "https://t.me/ModzBro",
-    "whats_new": "Brand new interface design\nEnd-to-end encryption update\nFaster media sharing\nBug fixes and stability"
+    "whats_new": "Brand new interface design\nEnd-to-end encryption update\nFaster media sharing\nBug fixes and stability",
+    "force_update": false,
+    "remind_later_hours": 0,
+    "countdown_seconds": 5,
+    "delay_seconds": 1,
+    "release_by": "Release by @ModzBro_Official",
+    "channel_url": "https://t.me/ModzBro_Official",
+    "profile1_url": "https://t.me/ModzBro_Official",
+    "profile2_url": "https://t.me/ModzBro"
+  },
+  "welcome_data": {
+    "status": true,
+    "delay_seconds": 2,
+    "countdown_seconds": 5,
+    "repeat_days": 0,
+    "max_show": 0,
+    "force_join": false,
+    "header_text": "@ModzBro_Official",
+    "header_url": "https://t.me/ModzBro_Official",
+    "join_url": "https://t.me/ModzBro_Official",
+    "profile2_url": "https://t.me/ModzBro",
+    "profile3_url": "https://t.me/no_madic",
+    "top_apps": [
+      {
+        "name": "MovieBox Premium",
+        "url": "https://t.me/ModzBro"
+      },
+      {
+        "name": "Youtube Premium",
+        "url": "https://t.me/ModzBro"
+      },
+      {
+        "name": "CricZ Tv Ads_Free",
+        "url": "https://t.me/ModzBro"
+      },
+      {
+        "name": "Lightroom Premium",
+        "url": "https://t.me/ModzBro"
+      },
+      {
+        "name": "Spotify Premium",
+        "url": "https://t.me/ModzBro"
+      }
+    ]
+  },
+  "network_data": {
+    "status": true,
+    "title": "No Internet Connection",
+    "message": "Please turn on Wi-Fi or mobile data to continue.",
+    "connect_text": "Connect",
+    "not_now_text": "Not now",
+    "force_exit": false
   }
 }
