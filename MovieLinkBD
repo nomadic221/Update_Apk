@@ -14,11 +14,11 @@
     "profile1_url": "https://t.me/ModzBro_Official",
     "profile2_url": "https://t.me/ModzBro",
     "colors": {
-      "red": false,
+      "red": true,
       "blue": false,
       "green": false,
       "yellow": false,
-      "orange": true,
+      "orange": false,
       "purple": false,
       "pink": false
     }
