@@ -12,7 +12,16 @@
     "release_by": "Release by @ModzBro_Official",
     "channel_url": "https://t.me/ModzBro_Official",
     "profile1_url": "https://t.me/ModzBro_Official",
-    "profile2_url": "https://t.me/ModzBro"
+    "profile2_url": "https://t.me/ModzBro",
+    "colors": {
+      "red": true,
+      "blue": false,
+      "green": false,
+      "yellow": false,
+      "orange": false,
+      "purple": false,
+      "pink": false
+    }
   },
   "welcome_data": {
     "status": true,
